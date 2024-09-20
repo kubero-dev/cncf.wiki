@@ -20,13 +20,14 @@ Describe what it does and why it's needed.
 Provide a brief, 100-300 word description of the project that explains what it does and why it's needed.
 
 ```
- 
+https://github.com/kubero-dev
 ```
 ### Org repo URL (provide if all repos under the org are in scope of the application)
 Add org URL here
 Provide the URL of GitHub or Gitlab organization of the projects if all repos under the org are in scope of the application. If no organization, provide "N/A".
 
 ```
+
  
 ```
 ### Project repo URL in scope of application *
@@ -41,7 +42,10 @@ Add additional repo URLs here
 Provide the URLs of any additional repos for this project's application if appropriate.
 
 ```
- 
+https://github.com/kubero-dev/kubero
+https://github.com/kubero-dev/kubero-operator
+https://github.com/kubero-dev/kubero-cli
+https://github.com/kubero-dev/docs 
 ```
 ### Website URL
 Add website URL here
@@ -55,34 +59,34 @@ Add Roadmap URL here
 Provide the URL of the project's roadmap.
 
 ```
- 
+https://github.com/orgs/kubero-dev/projects/1
 ```
 ### Roadmap context
 You may optionally provide any details of the roadmap you feel are required for clarity.
 
 ```
- 
+
 ```
 ### Contributing Guide *
 Add Contributing guide URL here
 Provide the URL of the project's contribution guide. If the guide is embedded in another file, please deep link to the correct header.
 
 ```
-
+https://github.com/kubero-dev/kubero/blob/main/CONTRIBUTING.md
 ```
 ### Code of Conduct (CoC) *
 Add CoC URL here
 Provide the URL of the project's code of conduct.
 
 ```
- 
+https://github.com/kubero-dev/kubero/blob/main/CODE_OF_CONDUCT.md
 ```
 ### Adopters
 Add Adopters URL here
 Provide the URL of the project's Adopters file. If no file exists, move on to the next question.
 
 ```
- 
+
 ```
 ### Contributing or Sponsoring Org
 Add sponsoring company or org URL here
@@ -103,7 +107,7 @@ Provide the URL of the project's maintainers file.
 By submitting this issue, you understand that if accepted, the project will be required to follow the CNCF IP Policy located at https://github.com/cncf/foundation/blob/master/charter.md#11-ip-policy
 
 ```
- 
+yes
 ```
 
 ### If the project is accepted, I agree the project will follow the CNCF IP Policy *
