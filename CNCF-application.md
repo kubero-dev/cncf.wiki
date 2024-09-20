@@ -5,68 +5,116 @@ Comma-separate multiple emails here
 
 Provide the email address(es) of individuals who should be contacted regarding this application. If more than one email is provided, please comma separate them.
 
+```
+ 
+```
 ### Project Summary *
 One-line summary of the project
-
 Provide a very brief, single line summary of the project.
 
+```
+ 
+```
 ### Project Description *
 Describe what it does and why it's needed.
 Provide a brief, 100-300 word description of the project that explains what it does and why it's needed.
 
+```
+ 
+```
 ### Org repo URL (provide if all repos under the org are in scope of the application)
 Add org URL here
 Provide the URL of GitHub or Gitlab organization of the projects if all repos under the org are in scope of the application. If no organization, provide "N/A".
 
+```
+ 
+```
 ### Project repo URL in scope of application *
 Add code repo URL here
 Provide the URL of the primary source code for the project. If there is no single repo but all repos under the org are in scope of the application, provide "N/A". If multiple repos (in addition to the primary repo) exist under an org, but not all are in scope, please enumerate in scope repos in the next question.
 
+```
+ 
+```
 ### Additional repos in scope of the application
 Add additional repo URLs here
 Provide the URLs of any additional repos for this project's application if appropriate.
 
+```
+ 
+```
 ### Website URL
 Add website URL here
 Provide the URL of the project's website. If the project has no website, please provide the primary repo URL again.
 
+```
+ 
+```
 ### Roadmap *
 Add Roadmap URL here
 Provide the URL of the project's roadmap.
 
+```
+ 
+```
 ### Roadmap context
 You may optionally provide any details of the roadmap you feel are required for clarity.
 
+```
+ 
+```
 ### Contributing Guide *
 Add Contributing guide URL here
 Provide the URL of the project's contribution guide. If the guide is embedded in another file, please deep link to the correct header.
 
+```
+ 
+```
 ### Code of Conduct (CoC) *
 Add CoC URL here
 Provide the URL of the project's code of conduct.
 
+```
+ 
+```
 ### Adopters
 Add Adopters URL here
 Provide the URL of the project's Adopters file. If no file exists, move on to the next question.
 
+```
+ 
+```
 ### Contributing or Sponsoring Org
 Add sponsoring company or org URL here
 Provide the URL of the project's contributing or sponsoring company/organization. If no such company/organization exists move on to the next question.
 
+
+```
+ 
+```
 ### Maintainers file *
 Add maintainer URL here
 Provide the URL of the project's maintainers file.
 
-
+```
+ 
+```
 ### IP Policy
 By submitting this issue, you understand that if accepted, the project will be required to follow the CNCF IP Policy located at https://github.com/cncf/foundation/blob/master/charter.md#11-ip-policy
 
+```
+ 
+```
 
 ### If the project is accepted, I agree the project will follow the CNCF IP Policy *
 
 Trademark and accounts
 By submitting this issue, you understand that if accepted, all project trademarks (such as the project name) and accounts will be donated to the CNCF. For more information please refer to the [CNCF IP Policy](https://github.com/cncf/foundation/blob/main/charter.md#11-ip-policy).
 
+
+```
+ 
+```
 
 ### If the project is accepted, I agree to donate all project trademarks and accounts to the CNCF *
 Yes 
