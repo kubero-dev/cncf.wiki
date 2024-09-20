@@ -48,7 +48,7 @@ Add website URL here
 Provide the URL of the project's website. If the project has no website, please provide the primary repo URL again.
 
 ```
- 
+https://www.kubero.dev
 ```
 ### Roadmap *
 Add Roadmap URL here
@@ -68,7 +68,7 @@ Add Contributing guide URL here
 Provide the URL of the project's contribution guide. If the guide is embedded in another file, please deep link to the correct header.
 
 ```
- 
+
 ```
 ### Code of Conduct (CoC) *
 Add CoC URL here
@@ -111,16 +111,13 @@ By submitting this issue, you understand that if accepted, the project will be r
 Trademark and accounts
 By submitting this issue, you understand that if accepted, all project trademarks (such as the project name) and accounts will be donated to the CNCF. For more information please refer to the [CNCF IP Policy](https://github.com/cncf/foundation/blob/main/charter.md#11-ip-policy).
 
-
 ```
- 
+yes
 ```
 
 ### If the project is accepted, I agree to donate all project trademarks and accounts to the CNCF *
-Yes 
-
 ```
- 
+yes
 ```
 ### Why CNCF? *
 The CNCF can provide the project with...
