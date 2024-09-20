@@ -119,38 +119,85 @@ By submitting this issue, you understand that if accepted, all project trademark
 ### If the project is accepted, I agree to donate all project trademarks and accounts to the CNCF *
 Yes 
 
+```
+ 
+```
 ### Why CNCF? *
 The CNCF can provide the project with...
 Why do you want to contribute the project to the CNCF? What value does being part of the CNCF provide the project? Provide detail on why you chose the CNCF that allows the TOC to consider alignment of expectations between the project and the ecosystem.
+
+```
+ 
+```
 
 ### Benefit to the Landscape *
 This project benefits the landscape by...
 How will adding this project benefit the CNCF landscape? What is the differentiator or enhancement this project provides to existing project, capabilities, or challenges within the landscape?
 
+```
+ 
+```
+
 ### Cloud Native 'Fit'
 This project...
 Please explain where you see the project "fitting" in the Cloud Native landscape. This should detail how the project is cloud native, which elements of cloud native the project embodies or exemplifies.
 
+```
+ 
+```
+
 ### Cloud Native 'Integration'
 What CNCF projects does this project complement or depend on, and how?
+
+```
+ 
+```
 
 ### Cloud Native Overlap
 What CNCF projects does this project overlap with, and how?
 
+```
+ 
+```
+
 ### Similar projects *
 Please list similar projects in the CNCF or elsewhere. If none exist, provide "N/A".
+
+```
+ 
+```
 
 ### Landscape *
 Are you already listed on the CNCF Landscape?
 
+```
+ 
+```
+
 ### Business Product or Service to Project separation *
 If this project is identical (name, features, etc.) or closely related to one or more products or services of the sponsoring company/organization(s), how do you plan to separate this project from any products in terms of organization and development? If it is not related to a product or service, just provide "N/A".
+
+```
+ 
+```
 
 ### Project presentations
 Has your project been presented to any TAG? If so, please link meeting notes and/or recordings as applicable.
 
+```
+ 
+```
+
 ### Project champions
 Please list any people who are part of CNCF leadership (TOC, TAGS, etc.) who can endorse or answer questions about your project.
 
+```
+ 
+```
+
 ### Additional information
 Any additional information you would like the TOC to consider when evaluating this project?
+
+```
+ 
+```
