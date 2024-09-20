@@ -136,7 +136,7 @@ This project benefits the landscape by...
 How will adding this project benefit the CNCF landscape? What is the differentiator or enhancement this project provides to existing project, capabilities, or challenges within the landscape?
 
 ```
- 
+https://landscape.cncf.io/?item=platform--paas-container-service--kubero
 ```
 
 ### Cloud Native 'Fit'
