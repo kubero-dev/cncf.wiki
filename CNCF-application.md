@@ -142,7 +142,7 @@ This project benefits the landscape by...
 How will adding this project benefit the CNCF landscape? What is the differentiator or enhancement this project provides to existing project, capabilities, or challenges within the landscape?
 
 ```
-https://landscape.cncf.io/?item=platform--paas-container-service--kubero
+
 ```
 
 ### Cloud Native 'Fit'
@@ -178,21 +178,23 @@ Please list similar projects in the CNCF or elsewhere. If none exist, provide "N
 Are you already listed on the CNCF Landscape?
 
 ```
- 
+Yes. It is listed under "Certified providers and partners/Paas and Container Services" and should be moved to "Projects and Products/Continuous Integration & Delivery" 
+
+https://landscape.cncf.io/?item=platform--paas-container-service--kubero
 ```
 
 ### Business Product or Service to Project separation *
 If this project is identical (name, features, etc.) or closely related to one or more products or services of the sponsoring company/organization(s), how do you plan to separate this project from any products in terms of organization and development? If it is not related to a product or service, just provide "N/A".
 
 ```
- 
+N/A 
 ```
 
 ### Project presentations
 Has your project been presented to any TAG? If so, please link meeting notes and/or recordings as applicable.
 
 ```
- 
+No
 ```
 
 ### Project champions
