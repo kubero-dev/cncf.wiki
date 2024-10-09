@@ -41,14 +41,13 @@ Add code repo URL here
 Provide the URL of the primary source code for the project. If there is no single repo but all repos under the org are in scope of the application, provide "N/A". If multiple repos (in addition to the primary repo) exist under an org, but not all are in scope, please enumerate in scope repos in the next question.
 
 ```
- 
+https://github.com/kubero-dev/kubero
 ```
 ### Additional repos in scope of the application
 Add additional repo URLs here
 Provide the URLs of any additional repos for this project's application if appropriate.
 
 ```
-https://github.com/kubero-dev/kubero
 https://github.com/kubero-dev/kubero-operator
 https://github.com/kubero-dev/kubero-cli
 https://github.com/kubero-dev/docs 
