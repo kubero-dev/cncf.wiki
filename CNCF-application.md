@@ -156,7 +156,11 @@ Please explain where you see the project "fitting" in the Cloud Native landscape
 What CNCF projects does this project complement or depend on, and how?
 
 ```
- 
+- Kubernetes
+- buildpacks.io
+- Operator Framework
+- Prometheus
+- Cert Manager
 ```
 
 ### Cloud Native Overlap
