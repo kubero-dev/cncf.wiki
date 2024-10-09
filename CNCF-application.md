@@ -174,7 +174,8 @@ What CNCF projects does this project overlap with, and how?
 Please list similar projects in the CNCF or elsewhere. If none exist, provide "N/A".
 
 ```
- 
+- Coolify
+- Caprover
 ```
 
 ### Landscape *
