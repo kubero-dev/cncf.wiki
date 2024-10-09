@@ -20,15 +20,14 @@ Describe what it does and why it's needed.
 Provide a brief, 100-300 word description of the project that explains what it does and why it's needed.
 
 ```
-https://github.com/kubero-dev
+Deploying applications on Kubernetes can be complex and requires a solid understanding of Kubernetes concepts, as well as proficiency in writing Helm or Kustomize manifests. **Kubero** simplifies this process by providing developers with an intuitive, user-friendly interface—either through a GUI or CLI—that streamlines deployment using standardized procedures aligned with the 12-factor app methodology. By automating adherence to best practices, Kubero enhances security while minimizing the operational burden. Its primary goal is to reduce the barriers for developers, making it easier to deploy, publish, and maintain applications on Kubernetes with minimal friction.
 ```
 ### Org repo URL (provide if all repos under the org are in scope of the application)
 Add org URL here
 Provide the URL of GitHub or Gitlab organization of the projects if all repos under the org are in scope of the application. If no organization, provide "N/A".
 
 ```
-
- 
+https://github.com/kubero-dev
 ```
 ### Project repo URL in scope of application *
 Add code repo URL here
