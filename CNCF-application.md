@@ -13,7 +13,7 @@ One-line summary of the project
 Provide a very brief, single line summary of the project.
 
 ```
- 
+Kubero provides a simple way to deploy 12-factor apps to kubernetes by using GitOps or containers.
 ```
 ### Project Description *
 Describe what it does and why it's needed.
