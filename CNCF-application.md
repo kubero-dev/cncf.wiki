@@ -96,17 +96,15 @@ Provide the URL of the project's Adopters file. If no file exists, move on to th
 ### Contributing or Sponsoring Org
 Add sponsoring company or org URL here
 Provide the URL of the project's contributing or sponsoring company/organization. If no such company/organization exists move on to the next question.
-
-
 ```
- 
+N/A
 ```
 ### Maintainers file *
 Add maintainer URL here
 Provide the URL of the project's maintainers file.
 
 ```
- 
+TODO
 ```
 ### IP Policy
 By submitting this issue, you understand that if accepted, the project will be required to follow the CNCF IP Policy located at https://github.com/cncf/foundation/blob/master/charter.md#11-ip-policy
@@ -287,12 +285,12 @@ No
 Please list any people who are part of CNCF leadership (TOC, TAGS, etc.) who can endorse or answer questions about your project.
 
 ```
- 
+N/A
 ```
 
 ### Additional information
 Any additional information you would like the TOC to consider when evaluating this project?
 
 ```
- 
+N/A
 ```
