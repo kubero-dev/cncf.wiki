@@ -25,7 +25,7 @@ Deploying applications on Kubernetes can be complex and requires a solid underst
 concepts, as well as proficiency in writing Helm or Kustomize manifests. **Kubero** simplifies 
 this process by providing developers with an intuitive, user-friendly interface—either through a 
 GUI or CLI—that streamlines deployment using standardized procedures aligned with the 12-factor app 
-methodology. By automating adherence to best practices, Kubero enhances security while minimizing the 
+principles. By automating adherence to best practices, Kubero enhances security while minimizing the 
 operational burden. Its primary goal is to reduce the barriers for developers, making it easier to deploy, 
 publish, and maintain applications on Kubernetes with minimal friction.
 ```
@@ -141,6 +141,20 @@ This project benefits the landscape by...
 How will adding this project benefit the CNCF landscape? What is the differentiator or enhancement this project provides to existing project, capabilities, or challenges within the landscape?
 
 ```
+Kubero can bring several benefits to the CNCF landscape by enhancing the ecosystem with a 
+user-friendly tool focused on simplifying Kubernetes deployments. While many CNCF projects 
+focus on various aspects of cloud-native infrastructure, Kubero's strength lies in 
+streamlining the deployment process, making it accessible for both small teams and large enterprises.
+
+A key differentiator is its focus on automation and ease of use, reducing the need for 
+deep Kubernetes expertise to efficiently manage applications. Kubero integrates well with 
+existing CNCF projects, such as Helm and ArgoCD, but stands out by providing an intuitive 
+interface and automation for deployment workflows, making Kubernetes adoption easier for 
+non-expert users.
+
+By addressing the challenge of Kubernetes complexity, Kubero fills a gap in the CNCF landscape, 
+complementing other projects by lowering the barrier for entry, encouraging broader adoption 
+of Kubernetes, and contributing to the overall goal of simplifying cloud-native technologies.
 
 ```
 
@@ -182,7 +196,8 @@ Please list similar projects in the CNCF or elsewhere. If none exist, provide "N
 Are you already listed on the CNCF Landscape?
 
 ```
-Yes. It is listed under "Certified providers and partners/Paas and Container Services" and should be moved to "Projects and Products/Continuous Integration & Delivery" 
+Yes. Kubero is listed under "Certified providers and partners/Paas and Container Services" 
+and should be moved to "Projects and Products/Continuous Integration & Delivery" 
 
 https://landscape.cncf.io/?item=platform--paas-container-service--kubero
 ```
