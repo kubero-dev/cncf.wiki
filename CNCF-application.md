@@ -225,18 +225,10 @@ but it complements them with a unique focus on simplifying application deploymen
 workflows. Here are key overlaps:
 
 - ArgoCD: Both Kubero and ArgoCD focus on automating deployments. However, while ArgoCD 
-is primarily centered on GitOps workflows, Kubero may provide a simpler or more direct 
-deployment automation path for users who don’t need the full complexity of GitOps.
-
-- Argo CD: Both Kubero and Argo CD simplify the deployment process on Kubernetes. 
-However, while Argo CD focuses on GitOps for continuous delivery, Kubero integrates 
-Git-based deployments with a more Heroku-like developer experience. It pulls code, 
-runs build scripts, and deploys applications without requiring Docker images, which 
-contrasts with Argo CD's container-centric approach
-
-- Flux: Like ArgoCD, Flux focuses on GitOps, but Kubero might offer a less complex setup 
-for users who want quicker deployments with fewer configuration steps, while still 
-leveraging automation.
+focuses on GitOps for continuous delivery, Kubero integrates Git-based deployments with 
+a more Heroku-like developer experience. It pulls code, runs build scripts, and deploys 
+applications without requiring Docker images, which contrasts with Argo CD's 
+container-centric approach
 
 - Flux: Flux focuses on continuous and declarative Kubernetes application management 
 using GitOps principles, which overlaps with Kubero's automated deployments triggered 
