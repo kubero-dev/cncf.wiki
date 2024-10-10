@@ -183,6 +183,10 @@ orchestration and management.
 
 The project embodies cloud-native elements by promoting:
 
+- Self-service and rapid provisioning: Kubero abstracts infrastructure management 
+and simplifies setup, making it quick for developers to get applications running in 
+the cloud without specialized Kubernetes knowledge
+
 - Scalability: It allows for easy scaling of applications based on demand, leveraging 
 Kubernetes’ native capabilities for scaling pods and services.
 
