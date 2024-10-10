@@ -220,18 +220,39 @@ Kubero overlaps with several CNCF projects, particularly in the Kubernetes ecosy
 but it complements them with a unique focus on simplifying application deployment 
 workflows. Here are key overlaps:
 
-ArgoCD: Both Kubero and ArgoCD focus on automating deployments. However, while ArgoCD 
+- ArgoCD: Both Kubero and ArgoCD focus on automating deployments. However, while ArgoCD 
 is primarily centered on GitOps workflows, Kubero may provide a simpler or more direct 
 deployment automation path for users who don’t need the full complexity of GitOps.
 
-Flux: Like ArgoCD, Flux focuses on GitOps, but Kubero might offer a less complex setup 
+- Argo CD: Both Kubero and Argo CD simplify the deployment process on Kubernetes. 
+However, while Argo CD focuses on GitOps for continuous delivery, Kubero integrates 
+Git-based deployments with a more Heroku-like developer experience. It pulls code, 
+runs build scripts, and deploys applications without requiring Docker images, which 
+contrasts with Argo CD's container-centric approach
+
+- Flux: Like ArgoCD, Flux focuses on GitOps, but Kubero might offer a less complex setup 
 for users who want quicker deployments with fewer configuration steps, while still 
 leveraging automation.
+
+- Flux: Flux focuses on continuous and declarative Kubernetes application management 
+using GitOps principles, which overlaps with Kubero's automated deployments triggered 
+by Git. However, Kubero integrates more tightly with the build and execution phases, 
+allowing developers to deploy code changes instantly without Dockerfile or manifest 
+creation​
+
+- Tekton: Like Tekton, Kubero includes a CI/CD pipeline. However, Kubero's pipeline 
+is optimized for speed and simplicity, as it bypasses the traditional container 
+build-push-pull workflow. Instead, it directly runs build scripts from the code 
+repository, making it faster than Tekton, which often involves container builds and 
+more complex workflows
 
 Kubero stands out by providing simplicity, reducing the complexity of using these tools 
 individually or together. It complements these projects by addressing the need for a 
 more intuitive deployment process, especially for smaller teams or less experienced 
 Kubernetes users.
+
+By leveraging these differences, Kubero targets developers seeking rapid, Heroku-like 
+simplicity for Kubernetes application deployments.
 ```
 
 ### Similar projects *
