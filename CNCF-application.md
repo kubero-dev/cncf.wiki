@@ -216,7 +216,22 @@ What CNCF projects does this project complement or depend on, and how?
 What CNCF projects does this project overlap with, and how?
 
 ```
- 
+Kubero overlaps with several CNCF projects, particularly in the Kubernetes ecosystem, 
+but it complements them with a unique focus on simplifying application deployment 
+workflows. Here are key overlaps:
+
+ArgoCD: Both Kubero and ArgoCD focus on automating deployments. However, while ArgoCD 
+is primarily centered on GitOps workflows, Kubero may provide a simpler or more direct 
+deployment automation path for users who don’t need the full complexity of GitOps.
+
+Flux: Like ArgoCD, Flux focuses on GitOps, but Kubero might offer a less complex setup 
+for users who want quicker deployments with fewer configuration steps, while still 
+leveraging automation.
+
+Kubero stands out by providing simplicity, reducing the complexity of using these tools 
+individually or together. It complements these projects by addressing the need for a 
+more intuitive deployment process, especially for smaller teams or less experienced 
+Kubernetes users.
 ```
 
 ### Similar projects *
