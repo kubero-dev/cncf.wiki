@@ -133,7 +133,19 @@ The CNCF can provide the project with...
 Why do you want to contribute the project to the CNCF? What value does being part of the CNCF provide the project? Provide detail on why you chose the CNCF that allows the TOC to consider alignment of expectations between the project and the ecosystem.
 
 ```
- 
+Contributing Kubero to the CNCF offers several key benefits for both the project and the 
+broader cloud-native community. As a project maintained by a single developer, joining 
+CNCF would provide a collaborative ecosystem where Kubero can gain visibility, credibility, 
+and access to a larger pool of contributors. This ensures long-term sustainability by 
+distributing maintenance efforts and promoting open governance.
+
+CNCF offers a well-established platform that fosters innovation and ensures that cloud-native 
+projects grow with community support. By contributing Kubero to CNCF, the project would align 
+with CNCF's mission of democratizing cloud-native technologies, accelerating its evolution and 
+adoption in line with industry best practices.
+
+By becoming a CNCF project, Kubero would be validated through the CNCF’s robust governance 
+model, encouraging broader adoption and increasing confidence among users and contributors.
 ```
 
 ### Benefit to the Landscape *
@@ -163,7 +175,30 @@ This project...
 Please explain where you see the project "fitting" in the Cloud Native landscape. This should detail how the project is cloud native, which elements of cloud native the project embodies or exemplifies.
 
 ```
- 
+Kubero fits well within the Cloud Native landscape as it exemplifies key principles 
+like scalability, automation, and container orchestration, which are core to cloud-native 
+applications. As a Kubernetes deployment tool, Kubero is inherently cloud-native because 
+it operates within the Kubernetes ecosystem, leveraging its strengths in container 
+orchestration and management.
+
+The project embodies cloud-native elements by promoting:
+
+- Scalability: It allows for easy scaling of applications based on demand, leveraging 
+Kubernetes’ native capabilities for scaling pods and services.
+
+- Automation: Kubero enhances automation by simplifying the deployment pipeline, 
+making CI/CD workflows more accessible, and ensuring that application updates and 
+rollouts can happen seamlessly and automatically.
+
+- Portability: By building on Kubernetes, it ensures that applications are portable 
+across cloud providers and on-prem environments, consistent with the cloud-native 
+emphasis on flexibility and avoiding vendor lock-in.
+
+- Resilience: Through automated deployments and rollbacks, Kubero supports self-healing, 
+a key aspect of cloud-native applications.
+
+By integrating these principles, Kubero strengthens cloud-native application development 
+and management, promoting Kubernetes adoption across the CNCF ecosystem.
 ```
 
 ### Cloud Native 'Integration'
