@@ -104,7 +104,7 @@ Add maintainer URL here
 Provide the URL of the project's maintainers file.
 
 ```
-TODO
+https://github.com/kubero-dev/kubero/blob/main/MAINTAINERS.md
 ```
 ### IP Policy
 By submitting this issue, you understand that if accepted, the project will be required to follow the CNCF IP Policy located at https://github.com/cncf/foundation/blob/master/charter.md#11-ip-policy
